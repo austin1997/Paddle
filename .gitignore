@@ -52,6 +52,7 @@ build_doc/
 *.pyc
 *.log
 
+.venv/
 .vscode
 .comate
 .claude/*
